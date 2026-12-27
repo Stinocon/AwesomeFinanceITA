@@ -53,6 +53,7 @@ Una raccolta più o meno **curata** di risorse finanziarie per investitori itali
 - **[Wattene](https://wattene.it/)** - Comparazione tariffe energia
 - **[Calcolafisco](https://www.calcolafisco.com/)** - Calcolatori fiscali
 - **[FaiDueConti](https://www.faidueconti.it/)** - Calcolatori vari
+- **[Calcolo estinzione anticipata](https://z-ax.com/loancalc/it/extra-payment-loan-calculator/)** - Mesi e interessi risparmiati con un versamento extra mensile su mutuo o prestito, con le regole sulle penali (art. 120-ter e 125-sexies TUB)
 - **[Spenda](https://spenda.it/osservatorio-prezzi)** - Osservatorio prezzi
 - **[Cambi Agenzia delle Entrate](https://allratestoday.com/tax-authority-rates-api/adecambi/)** - Cambi medi mensili dell'Agenzia delle Entrate (art. 110, c. 9 TUIR) per convertire in euro redditi e attività estere (quadro RW, IVAFE); tabella del mese consultabile, pagina in inglese, API con chiave, storico a pagamento
 
