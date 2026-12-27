@@ -44,6 +44,7 @@ Una raccolta più o meno **curata** di risorse finanziarie per investitori itali
 - **[Visual Capitalist](https://www.visualcapitalist.com/)** - Infografiche economiche ben fatte
 - **[I Soldi degli altri](https://isoldideglialtri.com/)** - Racconti di un gestore patrimoniale
 - **[Rational Reminder](https://rationalreminder.ca/)** - Approccio scientifico agli investimenti
+- **[Rendite Passive](https://renditepassive.net/)** - Finanza personale e investimenti passivi, attivo da oltre 10 anni
 
 ## 🧮 Strumenti vari
 
