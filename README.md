@@ -32,6 +32,7 @@ Una raccolta più o meno **curata** di risorse finanziarie per investitori itali
 - **[Finviz Heatmap](https://finviz.com/map.ashx)** - Heatmap mercato
 - **[PortfoliosLab](https://portfolioslab.com)** - Perf and Risk / Analysys, Optimization, Factor Model, PFs, Screeners
 - **[SiftingIO](https://sifting.io/tools/market-data-export)** - Grafici e download CSV/Excel di dati su azioni USA, forex, materie prime e criptovalute. Anteprima limitata delle ultime 24 ore senza account; storico più ampio con account e chiave API, nei limiti del piano. Piano gratuito per uso interno non commerciale.
+- **[AI K-Stock Data](https://aikstockdata.com/)** - Dati giornalieri di fine giornata per le società quotate in Corea del Sud: chiusure ufficiali T+1 di KOSPI, KOSDAQ e KONEX, orari di deposito delle comunicazioni DART e utili, via file JSON/CSV, OpenAPI e server MCP senza registrazione né chiave API. Dati non in tempo reale; licenza dei dati per uso non commerciale.
 
 
 ## 📰 Blog e Risorse educative
